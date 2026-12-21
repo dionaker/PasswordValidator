@@ -1,4 +1,4 @@
-C:\Users\gio40\OneDrive\Desktopimport java.util.Scanner; // Importa a classe Scanner para leitura de dados do teclado
+import java.util.Scanner; // Importa a classe Scanner para leitura de dados do teclado
 
 public class PortaEletronica{
 
